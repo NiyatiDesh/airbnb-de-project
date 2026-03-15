@@ -1,0 +1,10 @@
+snapshots:
+  - name: dim_listings
+    relation: ref('listings')
+    config: 
+      schema: gold #where we want to dump data
+      database: AIRBNB
+      unique_key: LISTING_ID # on which column it will appy the SCD type 2
+      strategy: timestamp
+      updated_at: LISTING_CREATED_AT # column to use
+      dbt_valid_to_current: "to_date('9999-12-31')" # instead of null
