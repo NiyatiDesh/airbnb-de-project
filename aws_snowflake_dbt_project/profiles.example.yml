@@ -1,0 +1,14 @@
+# Copy this to profiles.yml and fill in your specific credentials
+aws_snowflake_dbt_project:
+  outputs:
+    dev:
+      account: [your_account]
+      database: AIRBNB
+      password: [your_password]
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: [your_username]
+      warehouse: COMPUTE_WH
+  target: dev
