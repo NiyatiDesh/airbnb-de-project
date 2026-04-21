@@ -6,5 +6,7 @@ dist/
 wheels/
 *.egg-info
 
+aws_snowflake_dbt_project/profiles.yml
+
 # Virtual environments
 .venv
